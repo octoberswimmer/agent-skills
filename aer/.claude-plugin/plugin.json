@@ -1,0 +1,9 @@
+{
+  "name": "aer",
+  "version": "0.1.0",
+  "description": "Skills for aer, the Apex Execution Runtime. Write and run Apex unit tests without a Salesforce org.",
+  "author": { "name": "OctoberSwimmer" },
+  "homepage": "https://www.aertest.com/",
+  "repository": "https://github.com/octoberswimmer/agent-skills",
+  "keywords": ["apex", "salesforce", "testing", "aer", "test-runner"]
+}

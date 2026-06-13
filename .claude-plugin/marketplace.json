@@ -1,0 +1,24 @@
+{
+  "name": "octoberswimmer",
+  "owner": {
+    "name": "OctoberSwimmer"
+  },
+  "metadata": {
+    "description": "OctoberSwimmer agent skills for aer, the Apex Execution Runtime.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "aer",
+      "source": "./aer",
+      "description": "Write and run Apex unit tests with aer, the Apex Execution Runtime — no Salesforce org required.",
+      "version": "0.1.0",
+      "author": {
+        "name": "OctoberSwimmer"
+      },
+      "homepage": "https://www.aertest.com/",
+      "keywords": ["apex", "salesforce", "testing", "aer", "test-runner"],
+      "strict": false
+    }
+  ]
+}
