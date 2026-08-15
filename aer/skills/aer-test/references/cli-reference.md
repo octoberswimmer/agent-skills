@@ -10,7 +10,7 @@ aer test [directories... | files...] [flags]
 
 Arguments may be directories (loaded whole) or individual `.cls`/`.trigger` files (workspace
 auto-detected so dependencies resolve; `--filter-path` is applied automatically to run only the
-requested file's tests). No argument uses the current directory.
+requested file's tests). At least one argument is required — use `.` for the current directory.
 
 ---
 

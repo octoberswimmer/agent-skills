@@ -45,7 +45,7 @@ standard library against an in-memory database seeded from local object metadata
 ## Quickstart
 
 ```bash
-aer test                       # discover and run every @IsTest method under the cwd
+aer test .                     # discover and run every @IsTest method under the cwd
 aer test force-app             # run all tests in a directory (force-app is the SFDX default)
 aer test force-app -f MyTest   # run only test methods/classes matching "MyTest"
 aer test force-app -v          # verbose: show System.debug output
@@ -64,7 +64,9 @@ failed** — rely on the exit code in scripts, not on scraping text.
 - **A single `.cls`/`.trigger` file** triggers *workspace auto-detection*: aer walks up to the
   enclosing `sfdx-project.json` / `package.xml`, loads the whole workspace so sibling classes
   resolve, then auto-applies `--filter-path` so only tests from that file run.
-- **No argument** uses the current directory.
+
+At least one directory or file argument is required — use `aer test .` for the current
+directory.
 
 ---
 
